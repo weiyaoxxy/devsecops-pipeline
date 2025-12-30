@@ -1,0 +1,15 @@
+# Binaries and builds
+app/main
+*.exe
+*.out
+
+# Reports (generated in CI)
+reports/*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# K3s state (local only)
+/etc/rancher/
+/var/lib/rancher/
